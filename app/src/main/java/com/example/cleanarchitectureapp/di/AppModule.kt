@@ -6,6 +6,7 @@ import androidx.room.RoomDatabase
 import com.example.cleanarchitectureapp.feauture_note.data.data_source.NoteDataBase
 import com.example.cleanarchitectureapp.feauture_note.data.repository.NoteRepositoryImpl
 import com.example.cleanarchitectureapp.feauture_note.domain.reposiory.NoteRepository
+import com.example.cleanarchitectureapp.feauture_note.domain.use_case.AddNoteUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.DeleteNoteUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.GetNotesUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.NoteUseCases
@@ -39,7 +40,8 @@ object AppModule {
     fun provideNoteUseCases(repository: NoteRepository): NoteUseCases {
         return NoteUseCases(
             getNotesUseCase = GetNotesUseCase(repository),
-            deleteNoteUseCase = DeleteNoteUseCase(repository)
+            deleteNoteUseCase = DeleteNoteUseCase(repository),
+            addNote = AddNoteUseCase(repository)
         )
     }
 }

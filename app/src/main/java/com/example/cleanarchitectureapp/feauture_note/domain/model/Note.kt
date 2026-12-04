@@ -1,5 +1,6 @@
 package com.example.cleanarchitectureapp.feauture_note.domain.model
 
+import android.os.Message
 import androidx.compose.ui.graphics.Color
 import androidx.room.Entity
 import androidx.room.PrimaryKey
@@ -22,3 +23,5 @@ data class Note(
         val noteColor = listOf(RedOrange, LightGreen, Violet, BabyBlue, RedPink)
     }
 }
+
+class InvalidNoteException(message: String): Exception(message)
