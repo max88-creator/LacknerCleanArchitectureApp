@@ -8,4 +8,8 @@ import com.example.cleanarchitectureapp.feauture_note.domain.model.NoteDao
 @Database(entities = [Note::class], version = 1)
 abstract class NoteDataBase: RoomDatabase() {
     abstract fun noteDao(): NoteDao
+
+    companion object {
+        const val DATABASE_NAME = "notes_db"
+    }
 }
