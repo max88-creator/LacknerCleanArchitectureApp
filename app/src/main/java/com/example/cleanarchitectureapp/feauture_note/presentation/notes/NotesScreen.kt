@@ -37,6 +37,7 @@ import androidx.navigation.NavController
 import com.example.cleanarchitectureapp.R
 import com.example.cleanarchitectureapp.feauture_note.presentation.notes.components.NoteItem
 import com.example.cleanarchitectureapp.feauture_note.presentation.notes.components.OrderSection
+import com.example.cleanarchitectureapp.feauture_note.presentation.notes.viewModel.NotesViewModel
 import kotlinx.coroutines.launch
 
 @Composable
