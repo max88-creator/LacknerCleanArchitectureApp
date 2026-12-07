@@ -35,6 +35,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.example.cleanarchitectureapp.R
+import com.example.cleanarchitectureapp.Screen
 import com.example.cleanarchitectureapp.feauture_note.presentation.notes.components.NoteItem
 import com.example.cleanarchitectureapp.feauture_note.presentation.notes.components.OrderSection
 import com.example.cleanarchitectureapp.feauture_note.presentation.notes.viewModel.NotesViewModel
@@ -54,7 +55,9 @@ fun NotesScreen(
     Scaffold(
         floatingActionButton = {
             FloatingActionButton(
-                onClick = {},
+                onClick = {
+                    navController.navigate(Screen.AddEditNoteScreen.routes)
+                },
                 containerColor = MaterialTheme.colorScheme.primary
             ) {
                 Icon(
@@ -117,7 +120,10 @@ fun NotesScreen(
                         modifier = Modifier
                             .fillMaxWidth()
                             .clickable {
-
+                                navController.navigate(
+                                    Screen.AddEditNoteScreen.routes +
+                                            "?noteId=${note.id}&noteColor=${note.color}"
+                                )
                             },
                         onDeleteClick = {
                             viewModel.onEvent(NotesEvent.DeleteNote(note))
@@ -126,9 +132,9 @@ fun NotesScreen(
                                     message = "Note deleted",
                                     actionLabel = "Undo"
                                 )
-                               if (result == SnackbarResult.ActionPerformed) {
-                                   viewModel.onEvent(NotesEvent.RestoreNote)
-                               }
+                                if (result == SnackbarResult.ActionPerformed) {
+                                    viewModel.onEvent(NotesEvent.RestoreNote)
+                                }
                             }
                         }
                     )

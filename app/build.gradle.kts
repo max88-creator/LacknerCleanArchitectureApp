@@ -10,7 +10,9 @@ plugins {
 android {
     namespace = "com.example.cleanarchitectureapp"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
