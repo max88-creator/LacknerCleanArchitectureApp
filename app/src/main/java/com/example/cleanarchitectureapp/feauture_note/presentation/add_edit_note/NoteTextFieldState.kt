@@ -1,4 +1,4 @@
-package com.example.cleanarchitectureapp.feauture_note.presentation.notes.viewModel
+package com.example.cleanarchitectureapp.feauture_note.presentation.add_edit_note
 
 data class NoteTextFieldState(
     val text: String = "",

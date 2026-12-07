@@ -1,4 +1,4 @@
-package com.example.cleanarchitectureapp.feauture_note.presentation.notes.viewModel
+package com.example.cleanarchitectureapp.feauture_note.presentation.add_edit_note
 
 import androidx.compose.ui.focus.FocusState
 
