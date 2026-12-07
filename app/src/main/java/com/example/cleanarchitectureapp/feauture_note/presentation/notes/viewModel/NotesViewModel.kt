@@ -1,4 +1,4 @@
-package com.example.cleanarchitectureapp.feauture_note.presentation.notes
+package com.example.cleanarchitectureapp.feauture_note.presentation.notes.viewModel
 
 import androidx.compose.runtime.State
 import androidx.compose.runtime.mutableStateOf
@@ -8,6 +8,8 @@ import com.example.cleanarchitectureapp.feauture_note.domain.model.Note
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.NoteUseCases
 import com.example.cleanarchitectureapp.feauture_note.domain.util.NoteOrder
 import com.example.cleanarchitectureapp.feauture_note.domain.util.OrderType
+import com.example.cleanarchitectureapp.feauture_note.presentation.notes.NotesEvent
+import com.example.cleanarchitectureapp.feauture_note.presentation.notes.NotesState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.launchIn

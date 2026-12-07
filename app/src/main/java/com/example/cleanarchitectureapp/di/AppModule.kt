@@ -8,6 +8,7 @@ import com.example.cleanarchitectureapp.feauture_note.data.repository.NoteReposi
 import com.example.cleanarchitectureapp.feauture_note.domain.reposiory.NoteRepository
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.AddNoteUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.DeleteNoteUseCase
+import com.example.cleanarchitectureapp.feauture_note.domain.use_case.GetNoteUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.GetNotesUseCase
 import com.example.cleanarchitectureapp.feauture_note.domain.use_case.NoteUseCases
 import dagger.Module
@@ -41,7 +42,8 @@ object AppModule {
         return NoteUseCases(
             getNotesUseCase = GetNotesUseCase(repository),
             deleteNoteUseCase = DeleteNoteUseCase(repository),
-            addNote = AddNoteUseCase(repository)
+            addNote = AddNoteUseCase(repository),
+            getNoteUseCase = GetNoteUseCase(repository)
         )
     }
 }
